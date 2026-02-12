@@ -1,0 +1,5 @@
+I've learned a lot this week about Git and GitHub. I learned that GitHub is a neccessary
+ tool to have in order to save projects and be able to go back and log all changes, 
+ and what said changes were. I also learned that it only take about 4 steps to push a file 
+ into the repository. I learned that even if its not a file I want to share, I can add
+ a file to Git and it will store it for me in the cloud.S  
